@@ -1,0 +1,39 @@
+{
+  "name": "stock-analyzr-mcp",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:unit": "jest tests/unit",
+    "test:integration": "tsx tests/run-tests.ts",
+    "test:api": "tsx tests/test-direct.ts",
+    "test:mcp": "tsx tests/simple-test.ts",
+    "test:comprehensive": "tsx tests/comprehensive-test.ts",
+    "test:all": "npm run test:unit && npm run test:integration",
+    "test:coverage": "jest --coverage",
+    "lint": "tsc --noEmit"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.17.4",
+    "@types/node": "^24.3.0",
+    "axios": "^1.11.0",
+    "dotenv": "^17.2.1",
+    "node-cache": "^5.1.2",
+    "tsx": "^4.20.5",
+    "typescript": "^5.9.2"
+  },
+  "devDependencies": {
+    "@types/jest": "^30.0.0",
+    "jest": "^30.1.1",
+    "nodemon": "^3.1.10",
+    "ts-jest": "^29.4.1"
+  }
+}
